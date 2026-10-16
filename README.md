@@ -1,90 +1,124 @@
-# 👋 Hi, I'm Tuncay
+# 👋 Hi, I'm Tuncay Sarxanlı
 
-### 🛡️ Cybersecurity Student • 🐍 Python • 🐧 Linux • 🌐 Networking
+### 🛡️ Information Security Student at ASOIU | Aspiring Penetration Tester
 
-I'm a cybersecurity student from Azerbaijan, currently focused on building strong foundations in **Linux, networking, Python, and web security**.
+I'm a first-year Information Security student at **Azerbaijan State Oil and Industry University (ASOIU)**, building practical cybersecurity skills through hands-on labs, CTF challenges, programming, and independent learning.
 
-I'm learning by combining theory with hands-on practice through **Hack The Box, CTFs, labs, and personal projects**.
+I'm particularly interested in penetration testing, Linux security, network enumeration, and web application security.
 
----
-
-## 🧠 Currently Learning
-
-* 🐧 Linux & Linux Privilege Escalation
-* 🌐 Networking & Network Security
-* 🔎 Enumeration & Reconnaissance
-* 🌐 Web Security
-* 🐍 Python for Cybersecurity
-* 🚩 CTF Methodology
+My approach is simple: learn the fundamentals, practice in authorized lab environments, document what I learn, and keep improving.
 
 ---
 
-## 🛠️ Skills & Tools
+## 🎯 Current Learning Goals
 
-### 💻 Programming
+- 🐧 Linux administration and privilege escalation
+- 🌐 Networking and network security
+- 🔎 Network and service enumeration
+- 🪟 Windows security and privilege escalation
+- 🕸️ Web application security and OWASP Top 10
+- 🐍 Python and Bash scripting
+- 💻 C++ programming
+- 🚩 CTF methodology and technical documentation
+
+---
+
+## 🛠️ Technologies & Tools
+
+### Programming Languages
 
 <p>
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" width="40" height="40" alt="Python"/>
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bash/bash-original.svg" width="40" height="40" alt="Bash"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" width="40" height="40" alt="C++"/>
 </p>
 
-### 🐧 Systems & Networking
+### Operating Systems & Development
 
 <p>
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" width="40" height="40" alt="Linux"/>
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" width="40" height="40" alt="Git"/>
 </p>
 
-### 🛡️ Cybersecurity
+### Cybersecurity & Networking Tools
 
-<p>
+`Nmap` · `Gobuster` · `curl` · `smbclient` · `redis-cli` · `Wireshark`
 
-`Nmap` • `Wireshark` • `Gobuster` • `curl` • `smbclient` • `redis-cli`
-
-</p>
+*Actively expanding my knowledge through practical exercises and security labs.*
 
 ---
 
-## 🚩 Hands-on Practice
+## 🚩 Hands-on Cybersecurity Practice
 
-### Hack The Box
+### 🔹 Hack The Box (HTB)
 
-Currently practicing cybersecurity through Hack The Box labs and Starting Point machines.
+Practicing penetration testing, enumeration, exploitation fundamentals, and privilege escalation through hands-on labs.
 
-**Completed:**
+**Selected completed machines:**
+- 🐱 Meow
+- 🐮 Fawn
+- 💃 Dancing
+- 🔴 Redeemer
+- 📅 Appointment
+- 🧢 CAP
+- 🪟 Archetype
+- ...and many more labs and challenges!
 
-* 🐱 Meow
-* 🐮 Fawn
-* 🧢 CAP
-* 💃 Dancing
-* 🔴 Redeemer
-* 📅 Appointment
+### 🔹 TryHackMe (THM)
+
+Developing practical skills in Linux, web security, authentication, enumeration, and security fundamentals.
+
+**Selected completed rooms:**
+- 🌐 Neighbour — Web authentication and access control
+- 🕵️ CyberHeroes — Client-side authentication and JavaScript analysis
+- ...and more rooms and challenges!
+
+### 🔹 CTFs & Security Challenges
+
+Solving hands-on cybersecurity challenges to improve technical problem-solving, enumeration methodology, and vulnerability analysis.
+
+- Web security challenges
+- Linux and network enumeration
+- Authentication and access-control challenges
+- Credential discovery and security analysis
+- ...and more!
+
+### 🧠 What I Learn From Practice
+
+I focus on understanding **how vulnerabilities work, how to investigate them, and how they can be prevented** — rather than simply collecting flags.
+
+I continuously expand my experience through new labs, CTFs, and personal projects.
+
+## 💻 Projects & Technical Notes
+
+I'm building a personal portfolio of programming projects and cybersecurity learning resources.
+
+Planned and ongoing areas include:
+
+- **C++ Projects** — command-line applications, control flow, and input validation
+- **Python Projects** — automation and beginner-friendly security tools
+- **Cybersecurity Notes** — Linux, networking, enumeration, and web security
+- **CTF Write-ups** — technical methodology and lessons learned from completed challenges
+
+More projects and documentation will be published as they develop.
 
 ---
 
-## 📂 Featured Repositories
+## 🎓 Education
 
-🔹 **Cybersecurity Notes**
-My personal notes on networking, Linux, enumeration, web security, and cybersecurity concepts.
+**Azerbaijan State Oil and Industry University (ASOIU)**
 
-🔹 **Python Projects**
-Small projects and scripts created while improving my Python skills.
-
-🔹 **CTF Writeups**
-My methodology, lessons learned, and notes from hands-on labs and CTF challenges.
-
----
-## 📊 GitHub Stats
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=sarxanov&theme=tokyonight&hide_border=true" width="70%" />
-</p>
----
-
-## 📫 Contact
-
-* 📧 **[sarxanli.n@gmail.com](mailto:sarxanli.n@gmail.com)**
-* 📸 Instagram: [@linuxx_az](https://instagram.com/linuxx_az)
+Information Security — English-medium program
 
 ---
 
-### 🥷 Always learning. Always building. Always improving.
+## 📫 Connect With Me
+
+- 💼 **LinkedIn:** [Tuncay Sarxanlı](https://www.linkedin.com/in/tuncay-sarxanl%C4%B1-297146340/)
+- 📧 **Email:** [sarxanli.n@gmail.com](mailto:sarxanli.n@gmail.com)
+- 📸 **Instagram:** [@t4nc4y](https://instagram.com/t4nc4y)
+---
+
+### 🥷 Learn. Build. Test. Improve.
+
+*Developing practical cybersecurity skills one lab, one project, and one challenge at a time.*
