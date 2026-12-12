@@ -96,7 +96,3 @@ Information Security — English-medium program
 - 📧 **Email:** [sarxanli.n@gmail.com](mailto:sarxanli.n@gmail.com)
 - 📸 **Instagram:** [@t4nc4y](https://instagram.com/t4nc4y)
 ---
-
-### 🥷 Learn. Build. Test. Improve.
-
-*Developing practical cybersecurity skills one lab, one project, and one challenge at a time.*
