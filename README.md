@@ -50,28 +50,6 @@ My approach is simple: learn the fundamentals, practice in authorized lab enviro
 
 ## 🚩 Hands-on Cybersecurity Practice
 
-### 🔹 Hack The Box (HTB)
-
-Practicing penetration testing, enumeration, exploitation fundamentals, and privilege escalation through hands-on labs.
-
-**Selected completed machines:**
-- 🐱 Meow
-- 🐮 Fawn
-- 💃 Dancing
-- 🔴 Redeemer
-- 📅 Appointment
-- 🧢 CAP
-- 🪟 Archetype
-- ...and many more labs and challenges!
-
-### 🔹 TryHackMe (THM)
-
-Developing practical skills in Linux, web security, authentication, enumeration, and security fundamentals.
-
-**Selected completed rooms:**
-- 🌐 Neighbour — Web authentication and access control
-- 🕵️ CyberHeroes — Client-side authentication and JavaScript analysis
-- ...and more rooms and challenges!
 
 ### 🔹 CTFs & Security Challenges
 
